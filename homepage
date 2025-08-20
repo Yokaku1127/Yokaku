@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>白羊誌</title>
+<style>
+  body {
+    background-color: #c0c0c0; /* 古典的グレー背景 */
+    font-family: Arial, "ヒラギノ角ゴ", sans-serif;
+    color: #000080;
+    margin: 0;
+    padding: 0;
+  }
+
+  header {
+    background-color: #000080;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    font-size: 24px;
+    border-bottom: 3px double #ffffff;
+  }
+
+  nav {
+    background-color: #e0e0ff;
+    padding: 10px;
+    border-bottom: 2px solid #000080;
+  }
+
+  nav a {
+    color: #ff0000;
+    text-decoration: blink; /* 当時はよく使われた */
+    margin-right: 15px;
+    font-weight: bold;
+  }
+
+  main {
+    padding: 20px;
+  }
+
+  footer {
+    background-color: #000080;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 12px;
+    border-top: 2px solid #ffffff;
+  }
+
+  table {
+    border: 2px dashed #000080;
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+  }
+
+  td, th {
+    border: 1px solid #000080;
+    padding: 10px;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<header>
+扶揺に搏ち羊角して上ること九万里、雲気を絶え青天を負うて然る後に南を図り、且に南冥に適かんとす
+</header>
+
+<nav>
+  <a href="#">ホーム</a>
+  <a href="#">プロフィール</a>
+  <a href="#">リンク集</a>
+  <a href="#">掲示板</a>
+</nav>
+
+<main>
+  <h1>はじめに</h1>
+  <p>このページは、1990年代後半のインターネット黎明期をイメージして作られました。</p>
+
+  <table>
+    <tr>
+      <th>コンテンツ</th>
+      <th>説明</th>
+    </tr>
+    <tr>
+      <td>ニュース</td>
+      <td>最新情報はこちら</td>
+    </tr>
+    <tr>
+      <td>日記</td>
+      <td>日々の出来事を綴ります</td>
+    </tr>
+  </table>
+</main>
+
+<footer>
+  &copy; 2025 白羊誌
+</footer>
+
+</body>
+</html>
